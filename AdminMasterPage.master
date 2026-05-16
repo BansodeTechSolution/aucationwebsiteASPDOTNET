@@ -1,0 +1,46 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="AdminMasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body style="background: url('images/adminimg.jpg') no-repeat;background-size:cover;font-family:Arial;color:White;">
+<link href="style.css" rel="Stylesheet" />
+<ul><li><a href="adminHome.aspx">
+    <asp:Label ID="Label1" runat="server" Text="HOME"></asp:Label></a></li>
+<li><a href="addcategory.aspx">
+    <asp:Label ID="Label2" runat="server" Text="CATEGORY"></asp:Label></a></li>
+<li><a href= "adminmanageuser.aspx">
+    <asp:Label ID="Label6" runat="server" Text="USER"></asp:Label></a></li>
+<li><a href= "adminmanageseller.aspx">
+    <asp:Label ID="Label7" runat="server" Text="SWLLER"></asp:Label></a></li>    
+<li><a href= "addproduct.aspx">
+    <asp:Label ID="Label3" runat="server" Text="PRODUCT"></asp:Label></a></li>
+<li><a href="adminviewfeedback.aspx">
+    <asp:Label ID="Label4" runat="server" Text="FEEDBACK"></asp:Label></a></li>
+    <li><a href="adminshowsolditem.aspx">
+    <asp:Label ID="Label8" runat="server" Text="ORDER"></asp:Label></a></li>
+<li><a href="Adminviewprofile.aspx">
+   
+    <asp:Label ID="Label5" runat="server" Text="PROFILE"></asp:Label></a>
+    </li>
+<li ><asp:Label ID="lblemail" runat="server" Text="" ></asp:Label></li>
+<li><a href="adminlogin.aspx">
+    <asp:Label ID="lbllogin" runat="server" Text="LOGIN"></asp:Label></a></li>
+
+</ul>
+
+    <form id="form1" runat="server">
+    <div>
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    </div>
+    <div id="footer" align="center"><h2><b><i>Copyright © 2020 -  Online Aucation Shop Private Limited, India. All rights reserved.</i></b></h2> </div>
+    </form>
+</body>
+</html>
